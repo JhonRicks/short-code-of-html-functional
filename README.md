@@ -38,15 +38,4 @@ This code exemplifies a minimal yet fully functional HTML page structure with in
 - The `` section contains visible content and interactive elements.
 - The `` uses an inline JavaScript event handler (`onclick`) to respond to user clicks.
 
-This structure follows standard HTML5 conventions and is interpreted by browsers to display and enable basic interaction on a web page.[1][2][3][4][7]
-
-[1] https://www.freecodecamp.org/news/introduction-to-html/
-[2] https://www.w3schools.com/html/html_intro.asp
-[3] https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content
-[4] https://web.dev/learn/html/overview
-[5] https://www.w3schools.com/html/html_forms.asp
-[6] https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents
-[7] https://www.w3schools.com/html/html_basic.asp
-[8] https://web.dev/learn/html/document-structure
-[9] https://www.engr.colostate.edu/ets/html-structure/
-[10] https://www.w3.org/TR/html401/struct/global.html
+This structure follows standard HTML5 conventions and is interpreted by browsers to display and enable basic interaction on a web page.
